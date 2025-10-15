@@ -1,0 +1,117 @@
+/* Site-wide base styles to match the provided screenshot */
+body {
+  background-color: #d8f3f0; /* pale teal */
+  color: #0f172a; /* dark slate for good contrast */
+}
+
+.main-content {
+  padding-top: 80px; /* account for fixed navbar */
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+.hero {
+  padding: 60px 20px 120px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+}
+
+.hero p {
+  font-size: 14px;
+  color: #222;
+  margin: 0;
+}
+
+/* Improve overall text contrast */
+h1, h2, h3, h4, h5, h6 {
+  color: #0b132b;
+}
+
+p, li {
+  color: #0f172a;
+}
+
+/* Ensure navbar is readable on the red background */
+.navbar-default {
+  background-color: #b91c1c;
+  border-color: #b91c1c;
+}
+
+.navbar-default .navbar-brand,
+.navbar-default .navbar-nav > li > a {
+  color: #ffffff;
+}
+
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-nav > li > a:hover {
+  color: #ffe6e6;
+}
+
+/* Links in content area */
+a {
+  color: #0b5ed7;
+}
+
+a:hover, a:focus {
+  color: #0842a0;
+}
+
+/* Clean minimal borders for all sections */
+.panel, .well, .card, .section {
+  border: 1px solid #b8e6e0;
+  border-radius: 6px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Map container styling */
+#map {
+  border: 1px solid #b8e6e0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Hero section borders */
+.hero {
+  border: 1px solid #b8e6e0;
+  border-radius: 6px;
+  background-color: #ffffff;
+  margin: 20px 0;
+  padding: 40px 20px;
+}
+
+/* Page sections with consistent borders */
+.page-header {
+  border-bottom: 2px solid #b8e6e0;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+}
+
+/* Location info sections */
+.location-info, .opening-hours, .facilities, .reviews {
+  border: 1px solid #b8e6e0;
+  border-radius: 6px;
+  background-color: #ffffff;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+/* Form elements */
+.form-group, .form-control {
+  border: 1px solid #b8e6e0;
+  border-radius: 4px;
+}
+
+/* Clean footer border */
+footer {
+  border-top: 1px solid #b8e6e0;
+  margin-top: 40px;
+  padding-top: 20px;
+}
+
